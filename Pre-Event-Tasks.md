@@ -1,4 +1,5 @@
 1. Define what is the minimum solution required that we can present.
+
 _At a minimum we should be able to show that we can queue a list of people and allow a moderator to select one of the people to provide the audio that is fed to the room_
 
 2. Set up a collaborative environment.
