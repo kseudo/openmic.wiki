@@ -5,7 +5,7 @@ EG: 1. Click connect to join the session
 2. Once connected you can join the queue to talk to the moderator by clicking "Call Moderator"
 3. ..............
 
-Add some feedback for the user so they know the current state... maybe a banner across the top to say that you arr are now streaming to the moderator . 
+Add some feedback for the user so they know the current state... maybe a banner across the top to say that you arr are now streaming to the moderator. ALso when a call is rejected by the moderator instead of alerting we could just update this banner.    
 
 Make buttons bigger so that they look better on a mobile device
 
