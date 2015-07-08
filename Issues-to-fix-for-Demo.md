@@ -15,6 +15,7 @@ Remove the video feed (publisher), only the clients feed needs to show
 
 Make the clients video feed larger so that it shows better in the presentation
 
+#Fixed 
 
 Fontawsome not loading - we can probably remove this alltogether.**FIXED**
 
