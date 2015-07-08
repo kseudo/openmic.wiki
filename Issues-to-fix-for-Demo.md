@@ -17,13 +17,15 @@ Add the 'End call button' when a call is in progress so that the moderator can t
 
 Make the clients video feed larger so that it shows better in the presentation
 
-Make QR Code as big as possible so that it can be read from the audiance
 
-Add the URL above the QR code - http://kseudo.com:3002
-
-Update the QR code so that it points to  http://kseudo.com:3002 - test this also
 
 #Fixed 
+
+Make QR Code as big as possible so that it can be read from the audiance **FIXED**
+
+Add the URL above the QR code - http://kseudo.com:3002 **FIXED**
+
+Update the QR code so that it points to  http://kseudo.com:3002 - test this also **FIXED** tested also on kseudo.com
 
 Fontawsome not loading - we can probably remove this alltogether.**FIXED**
 
