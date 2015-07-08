@@ -1,5 +1,23 @@
-Fontawsome not loading - we can probably remove this alltogether.
+# Client Page
 
-Text on the CallModerator button not changing when the moderator accepts - it should say "End call" 
+Add some instructions at the top of the page
+EG: 1. Click connect to join the session
+2. Once connected you can join the queue to talk to the moderator by clicking "Call Moderator"
+3. ..............
 
-When you are a consumer you should only be able to see a button to call the moderator - at the moment you can see all users
+Add some feedback for the user so they know the current state... maybe a banner across the top to say that your are now streaming to the moderator. 
+
+Make buttons bigger so that they look better on a mobile device
+
+# Moderator Page 
+
+Remove the video feed (publisher), only the clients feed needs to show
+
+Make the clients video feed larger so that it shows better in the presentation
+
+
+Fontawsome not loading - we can probably remove this alltogether.**FIXED**
+
+Text on the CallModerator button not changing when the moderator accepts - it should say "End call" **FIXED**
+
+When you are a consumer you should only be able to see a button to call the moderator - at the moment you can see all users **FIXED**
