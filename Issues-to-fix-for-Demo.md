@@ -21,6 +21,8 @@ Make QR Code as big as possible so that it can be read from the audiance
 
 Add the URL above the QR code - http://kseudo.com:3002
 
+Update the QR code so that it points to  http://kseudo.com:3002 - test this also
+
 #Fixed 
 
 Fontawsome not loading - we can probably remove this alltogether.**FIXED**
