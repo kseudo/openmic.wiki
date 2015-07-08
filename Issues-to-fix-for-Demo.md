@@ -5,7 +5,7 @@ EG: 1. Click connect to join the session
 2. Once connected you can join the queue to talk to the moderator by clicking "Call Moderator"
 3. ..............
 
-Add some feedback for the user so they know the current state... maybe a banner across the top to say that your are now streaming to the moderator. 
+Add some feedback for the user so they know the current state... maybe a banner across the top to say that you arr are now streaming to the moderator . 
 
 Make buttons bigger so that they look better on a mobile device
 
@@ -14,6 +14,10 @@ Make buttons bigger so that they look better on a mobile device
 Remove the video feed (publisher), only the clients feed needs to show
 
 Make the clients video feed larger so that it shows better in the presentation
+
+Make QR Code as big as possible so that it can be read from the audiance
+
+Add the URL above the QR code - http://kseudo.com:3002
 
 #Fixed 
 
