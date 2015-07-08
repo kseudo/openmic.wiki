@@ -11,7 +11,9 @@ Make buttons bigger so that they look better on a mobile device
 
 # Moderator Page 
 
-Remove the video feed (publisher), only the clients feed needs to show
+Remove the video feed (publisher), only the clients feed needs to show.
+
+Add the 'End call button' when a call is in progress so that the moderator can terminate the call.
 
 Make the clients video feed larger so that it shows better in the presentation
 
